@@ -2,6 +2,28 @@
 
 Paket ini adalah **proyek Laravel 12 lengkap** dengan tema toko perlengkapan olahraga. Struktur dan konsep mengikuti modul praktikum Blade.php & Bootstrap 5: persiapan Laravel, dasar Blade, layout, Bootstrap grid, komponen, form/validasi, dan proyek mini.
 
+## Tampilan Aplikasi
+
+### Beranda
+
+![Halaman Beranda SPORTZONE](https://i.ibb.co/FLvJ7rTG/Whats-App-Image-2026-12-14-at-14-17-43.jpg)
+
+### Produk
+
+![Halaman Produk SPORTZONE](https://i.ibb.co/MDvBZvc8/Produk.jpg)
+
+### Pemesanan
+
+![Halaman Pemesanan SPORTZONE](https://i.ibb.co/cKBSSxC6/Pemesanan.jpg)
+
+### Kontak
+
+![Halaman Kontak SPORTZONE](https://i.ibb.co/Fq00v4X7/kontak.jpg)
+
+### Materi Bab 1–6
+
+![Halaman Materi Bab 1-6 SPORTZONE](https://i.ibb.co/1YXHMssg/Materi-1-6.jpg)
+
 ## Penting: ini bukan ZIP overlay
 Ekstrak ZIP ini, buka folder `SPORTZONE_Laravel_Bab1-7` di VS Code, lalu jalankan `composer install`. File `artisan` sudah tersedia di folder utama. Jangan jalankan perintah dari folder di dalam `app` atau `resources`.
 
